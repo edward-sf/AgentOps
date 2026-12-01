@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Trace Lens</title>
+  <desc id="desc">An aperture fixes attention on one event.</desc>
+<g transform="translate(0 0) scale(1.0000000)" ><path d="M8 48L26 24Q34 14 47 14H57Q70 14 78 26L91 46L79 62L68 47L65 42Q60 31 52 31H46Q40 31 36 37L27 49L36 61Q41 68 49 68H58L70 83H47Q33 83 23 69Z" fill="#271D2B" /><circle cx="51" cy="49" r="9" fill="#A43821"/></g>
+</svg>

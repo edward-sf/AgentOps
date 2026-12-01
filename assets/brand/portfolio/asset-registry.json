@@ -1,0 +1,84 @@
+{
+  "project": "AgentOps",
+  "revision": "v1",
+  "publicationStatus": "prepared",
+  "variants": [
+    {
+      "file": "card-480.webp",
+      "source": "card.svg",
+      "placement": "Gallery cover",
+      "alt": "Plum return and ivory span on a persimmon field of nested lines.",
+      "decorativeWhenAdjacentToTitle": true,
+      "width": 480,
+      "height": 360,
+      "bytes": 23398,
+      "objectKey": "images/projects/agentops/v1/card-480.webp"
+    },
+    {
+      "file": "card-800.webp",
+      "source": "card.svg",
+      "placement": "Gallery cover",
+      "alt": "Plum return and ivory span on a persimmon field of nested lines.",
+      "decorativeWhenAdjacentToTitle": true,
+      "width": 800,
+      "height": 600,
+      "bytes": 49280,
+      "objectKey": "images/projects/agentops/v1/card-800.webp"
+    },
+    {
+      "file": "card-1200.webp",
+      "source": "card.svg",
+      "placement": "Gallery cover",
+      "alt": "Plum return and ivory span on a persimmon field of nested lines.",
+      "decorativeWhenAdjacentToTitle": true,
+      "width": 1200,
+      "height": 900,
+      "bytes": 84548,
+      "objectKey": "images/projects/agentops/v1/card-1200.webp"
+    },
+    {
+      "file": "hero-960.webp",
+      "source": "hero.svg",
+      "placement": "Desktop case-study cover",
+      "alt": "AgentOps wordmark and an example run with a model call, tool call and second model call.",
+      "decorativeWhenAdjacentToTitle": false,
+      "width": 960,
+      "height": 540,
+      "bytes": 19248,
+      "objectKey": "images/projects/agentops/v1/hero-960.webp"
+    },
+    {
+      "file": "hero-1600.webp",
+      "source": "hero.svg",
+      "placement": "Desktop case-study cover",
+      "alt": "AgentOps wordmark and an example run with a model call, tool call and second model call.",
+      "decorativeWhenAdjacentToTitle": false,
+      "width": 1600,
+      "height": 900,
+      "bytes": 34204,
+      "objectKey": "images/projects/agentops/v1/hero-1600.webp"
+    },
+    {
+      "file": "hero-mobile-800.webp",
+      "source": "hero-mobile.svg",
+      "placement": "Mobile case-study cover",
+      "alt": "AgentOps mark on timing guides above the words \u201cInside an agent run.\u201d",
+      "decorativeWhenAdjacentToTitle": false,
+      "width": 800,
+      "height": 800,
+      "bytes": 20820,
+      "objectKey": "images/projects/agentops/v1/hero-mobile-800.webp"
+    },
+    {
+      "file": "social-card.png",
+      "source": "social-card.svg",
+      "placement": "Social preview",
+      "alt": "AgentOps. Inside an agent run. Agent tracing and evaluation.",
+      "decorativeWhenAdjacentToTitle": false,
+      "width": 1200,
+      "height": 630,
+      "bytes": 18822,
+      "objectKey": "images/projects/agentops/v1/social-card.png"
+    }
+  ]
+}

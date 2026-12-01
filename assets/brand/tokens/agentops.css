@@ -1,0 +1,17 @@
+/* AgentOps project artwork and brand surfaces */
+.agentops-brand,
+.agentops-brand[data-ao-theme="light"] {
+  --ao-surface: #FAF4EA;
+  --ao-text: #271D2B;
+  --ao-accent: #A43821;
+  --ao-secondary: #695561;
+  --ao-font: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --ao-mono: "Geist Mono", Menlo, Consolas, monospace;
+}
+
+.agentops-brand[data-ao-theme="dark"] {
+  --ao-surface: #271D2B;
+  --ao-text: #FAF4EA;
+  --ao-accent: #FF764F;
+  --ao-secondary: #CEBEC6;
+}

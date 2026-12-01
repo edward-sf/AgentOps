@@ -1,0 +1,24 @@
+{
+  "palette": {
+    "plum": "#271D2B",
+    "ivory": "#FAF4EA",
+    "persimmon": "#FF764F",
+    "oxide": "#A43821",
+    "mutedPlum": "#695561",
+    "dust": "#CEBEC6"
+  },
+  "themes": {
+    "light": {
+      "surface": "ivory",
+      "text": "plum",
+      "accent": "oxide",
+      "secondary": "mutedPlum"
+    },
+    "dark": {
+      "surface": "plum",
+      "text": "ivory",
+      "accent": "persimmon",
+      "secondary": "dust"
+    }
+  }
+}

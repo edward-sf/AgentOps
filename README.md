@@ -1,10 +1,17 @@
 # AgentOps
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/github/readme-dark.svg">
+  <img src="assets/brand/github/readme-light.svg" width="1280" alt="AgentOps — agent tracing and evaluation">
+</picture>
+
 > Autonomous AI Agent Evaluation & Monitoring Platform
 
 An observability and evaluation platform that allows engineering teams to test, monitor, and debug AI agents before and after deployment.
 
 ## Documentation
 
+- [Brand kit](assets/brand/usage.md) — logos, project artwork and usage guide.
 - [Architecture](docs/architecture.md): system overview, data model (ERD), deletion rules and API.
 
 ## Getting started
