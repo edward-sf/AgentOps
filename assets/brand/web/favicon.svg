@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" role="img" aria-labelledby="title desc">
   <title id="title">AgentOps</title>
-  <desc id="desc">Ivory and persimmon micro mark in a plum tile.</desc>
-<rect x="0" y="0" width="16" height="16" fill="#271D2B" rx="3"/><g transform="translate(1 1) scale(0.8750000)" ><path d="M5.5 1H9A7 7 0 0 1 9 15H0.5L1.5 12H9A4 4 0 0 0 9 4H4.5Z" fill="#FAF4EA" /><path d="M3.5 6.5H10L9 9.5H2.5Z" fill="#FF764F" /></g>
+  <desc id="desc">Mist and lime micro mark in a forest tile.</desc>
+<rect x="0" y="0" width="16" height="16" fill="#103833" rx="3"/><g transform="translate(1 1) scale(0.8750000)" ><path d="M1 8L4 4Q5 2 8 2H10Q12 2 13 4L15.5 7.5L13.5 10L11 6Q10 5 9 5H8Q7 5 6 6L4.5 8L6 10Q7 11.5 8 11.5H10L12 14H8Q5.5 14 4 12Z" fill="#F0F5DF" /><path d="M10 8A1.6 1.6 0 1 1 6.8 8A1.6 1.6 0 1 1 10 8Z" fill="#BBEF61" /></g>
 </svg>

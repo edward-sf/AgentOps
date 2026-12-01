@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
-  <title id="title">AgentOps · Span Return</title>
-  <desc id="desc">An open return encloses a shorter span. Three sloped starts step forward across the mark.</desc>
-<g transform="translate(0 0) scale(1.0000000)" ><path d="M32 8H54C76.09 8 94 25.91 94 48S76.09 88 54 88H4L10 72H54C67.25 72 78 61.25 78 48S67.25 24 54 24H26Z" fill="#271D2B" /><path d="M20 40H59L53 56H14Z" fill="#A43821" /></g>
+  <title id="title">AgentOps · Trace Lens</title>
+  <desc id="desc">An angular aperture frames a single event dot.</desc>
+<g transform="translate(0 0) scale(1.0000000)" ><path d="M8 48L26 24Q34 14 47 14H57Q70 14 78 26L91 46L79 62L68 47L65 42Q60 31 52 31H46Q40 31 36 37L27 49L36 61Q41 68 49 68H58L70 83H47Q33 83 23 69Z" fill="#103833" /><path d="M60 49A9 9 0 1 1 42 49A9 9 0 1 1 60 49Z" fill="#476C17" /></g>
 </svg>

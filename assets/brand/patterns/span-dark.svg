@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="48" viewBox="0 0 40 48" role="img" aria-labelledby="title desc">
   <title id="title">Span register tile</title>
   <desc id="desc">Transparent repeat tile with a timing line, tick and short span.</desc>
-<path d="M0 23.5L40 23.5" fill="none" stroke="#FAF4EA" stroke-width="1" opacity="0.15"/><path d="M7.5 19L7.5 27" fill="none" stroke="#FAF4EA" stroke-width="1" opacity="0.35"/><rect x="15.5" y="23" width="13" height="1" fill="#FAF4EA" opacity=".4"/>
+<path d="M0 23.5L40 23.5" fill="none" stroke="#F0F5DF" stroke-width="1" opacity="0.15"/><path d="M7.5 19L7.5 27" fill="none" stroke="#F0F5DF" stroke-width="1" opacity="0.35"/><rect x="15.5" y="23" width="13" height="1" fill="#F0F5DF" opacity=".4"/>
 </svg>

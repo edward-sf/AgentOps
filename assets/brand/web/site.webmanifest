@@ -2,8 +2,8 @@
   "name": "AgentOps",
   "short_name": "AgentOps",
   "display": "browser",
-  "background_color": "#FAF4EA",
-  "theme_color": "#271D2B",
+  "background_color": "#F0F5DF",
+  "theme_color": "#103833",
   "icons": [
     {
       "src": "icon-192.png",

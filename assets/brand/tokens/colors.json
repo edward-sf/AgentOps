@@ -1,24 +1,24 @@
 {
   "palette": {
-    "plum": "#271D2B",
-    "ivory": "#FAF4EA",
-    "persimmon": "#FF764F",
-    "oxide": "#A43821",
-    "mutedPlum": "#695561",
-    "dust": "#CEBEC6"
+    "forest": "#103833",
+    "mist": "#F0F5DF",
+    "lime": "#BBEF61",
+    "moss": "#476C17",
+    "fern": "#4E6756",
+    "sage": "#C1D1BD"
   },
   "themes": {
     "light": {
-      "surface": "ivory",
-      "text": "plum",
-      "accent": "oxide",
-      "secondary": "mutedPlum"
+      "surface": "mist",
+      "text": "forest",
+      "accent": "moss",
+      "secondary": "fern"
     },
     "dark": {
-      "surface": "plum",
-      "text": "ivory",
-      "accent": "persimmon",
-      "secondary": "dust"
+      "surface": "forest",
+      "text": "mist",
+      "accent": "lime",
+      "secondary": "sage"
     }
   }
 }

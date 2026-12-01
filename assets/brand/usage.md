@@ -1,6 +1,6 @@
 # AgentOps visual identity
 
-**Span Return · v1 proposal.** The open curve is a parent run. The shorter bar inside it is a child span, like a model request or tool call. Reading the three sloped ends from top to bottom gives the mark the stepped edge of a trace waterfall.
+**Trace Lens · Phosphor.** The angular aperture frames one event in an agent run. The central dot identifies the model request or tool call under inspection.
 
 ![AgentOps identity sheet with color palette, horizontal logo and icon-size proofs](preview.png)
 
@@ -21,20 +21,20 @@
 | Rendered project pill | [Light pill](portfolio/pill-light.svg) · [Dark pill](portfolio/pill-dark.svg) | Mark followed by name, 152 × 44 |
 | Browser and home screen | [Favicon SVG](web/favicon.svg) · [ICO](web/favicon.ico) · [App icon source](web/app-icon.svg) · [Touch icon](web/apple-touch-icon.png) · [Manifest](web/site.webmanifest) | ICO includes 16, 32 and 48 px frames. The touch icon is 180 px. The manifest uses 192 and 512 px PNGs. |
 
-“Light” and “dark” name the background that receives the asset. Give the symbol a margin at least as wide as its inner bar is thick, one sixth of the symbol canvas. For horizontal lockups, use the same margin measured from the symbol. Switch to the micro and a live text label when the full lockup would be narrower than 120 px. Keep its open side facing left.
+“Light” and “dark” name the background that receives the asset. Give the symbol a margin at least equal to one event-dot diameter. For horizontal lockups, use the same margin measured from the symbol. Switch to the micro and a live text label when the full lockup would be narrower than 120 px. Keep its opening facing down and right.
 
 ## Color and type
 
 | Color | Hex | Role |
 | --- | --- | --- |
-| Plum | `#271D2B` | Dark field, primary lettering and light-theme mark |
-| Ivory | `#FAF4EA` | Light field, reversed lettering and dark-theme mark |
-| Persimmon | `#FF764F` | Dark-theme span, large gallery field |
-| Oxide | `#A43821` | Light-theme span and accent text |
-| Muted plum | `#695561` | Secondary text on ivory |
-| Dust | `#CEBEC6` | Secondary text and guides on plum |
+| Forest | `#103833` | Dark field, primary lettering and light-theme mark |
+| Mist | `#F0F5DF` | Light field, reversed lettering and dark-theme mark |
+| Lime | `#BBEF61` | Dark-theme event dot on dark surfaces |
+| Moss | `#476C17` | Light-theme event dot and accent text |
+| Fern | `#4E6756` | Secondary text on mist |
+| Sage | `#C1D1BD` | Secondary text and guides on forest |
 
-Set interface copy in Geist and identifiers, durations and units in Geist Mono. The outlined wordmark uses Geist Semibold with tightened spacing. For browser text, use Helvetica Neue or Arial as sans fallbacks and Menlo or Consolas for monospace. Use the deep oxide accent for text on ivory. Reserve ivory on persimmon for large illustrative shapes. Use labels and shapes alongside color when showing run status.
+Set interface copy in Geist and identifiers, durations and units in Geist Mono. The outlined wordmark uses Geist Semibold with tightened spacing. For browser text, use Helvetica Neue or Arial as sans fallbacks and Menlo or Consolas for monospace. Use the deep moss accent for text on mist. Pair lime with forest for a distinct event marker. Use labels and shapes alongside color when showing run status.
 
 The [CSS tokens](tokens/agentops.css) and [JSON palette](tokens/colors.json) use matching theme roles. Add `class="agentops-brand"` to a branded component. Set `data-ao-theme="dark"` to select the dark values. The [light](patterns/span-light.svg) and [dark](patterns/span-dark.svg) 40 × 48 px timing tiles repeat on illustrations.
 
@@ -70,4 +70,4 @@ For a standalone AgentOps web surface, serve the contents of `web/` together so 
 
 ## Direction studies
 
-The kit develops [Span Return](studies/span-return.svg). [Trace Lens](studies/trace-lens.svg) centers attention on one event. [Twin Run](studies/twin-run.svg) aligns two profiles to suggest a version comparison. The [comparison sheet](studies/comparison.png) shows each at display size and at 16, 24 and 32 px.
+The chosen direction is [Trace Lens](studies/trace-lens.svg) in [Phosphor, palette B](studies/trace-lens-palettes.svg). The [original studies](studies/comparison.png) document the three candidate marks.

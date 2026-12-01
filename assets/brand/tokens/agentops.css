@@ -1,17 +1,17 @@
 /* AgentOps project artwork and brand surfaces */
 .agentops-brand,
 .agentops-brand[data-ao-theme="light"] {
-  --ao-surface: #FAF4EA;
-  --ao-text: #271D2B;
-  --ao-accent: #A43821;
-  --ao-secondary: #695561;
+  --ao-surface: #F0F5DF;
+  --ao-text: #103833;
+  --ao-accent: #476C17;
+  --ao-secondary: #4E6756;
   --ao-font: "Geist", "Helvetica Neue", Arial, sans-serif;
   --ao-mono: "Geist Mono", Menlo, Consolas, monospace;
 }
 
 .agentops-brand[data-ao-theme="dark"] {
-  --ao-surface: #271D2B;
-  --ao-text: #FAF4EA;
-  --ao-accent: #FF764F;
-  --ao-secondary: #CEBEC6;
+  --ao-surface: #103833;
+  --ao-text: #F0F5DF;
+  --ao-accent: #BBEF61;
+  --ao-secondary: #C1D1BD;
 }

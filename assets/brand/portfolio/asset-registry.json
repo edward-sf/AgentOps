@@ -7,33 +7,33 @@
       "file": "card-480.webp",
       "source": "card.svg",
       "placement": "Gallery cover",
-      "alt": "Plum return and ivory span on a persimmon field of nested lines.",
+      "alt": "Pale aperture and lime event dot on a deep green field with concentric guides.",
       "decorativeWhenAdjacentToTitle": true,
       "width": 480,
       "height": 360,
-      "bytes": 23398,
+      "bytes": 7742,
       "objectKey": "images/projects/agentops/v1/card-480.webp"
     },
     {
       "file": "card-800.webp",
       "source": "card.svg",
       "placement": "Gallery cover",
-      "alt": "Plum return and ivory span on a persimmon field of nested lines.",
+      "alt": "Pale aperture and lime event dot on a deep green field with concentric guides.",
       "decorativeWhenAdjacentToTitle": true,
       "width": 800,
       "height": 600,
-      "bytes": 49280,
+      "bytes": 13032,
       "objectKey": "images/projects/agentops/v1/card-800.webp"
     },
     {
       "file": "card-1200.webp",
       "source": "card.svg",
       "placement": "Gallery cover",
-      "alt": "Plum return and ivory span on a persimmon field of nested lines.",
+      "alt": "Pale aperture and lime event dot on a deep green field with concentric guides.",
       "decorativeWhenAdjacentToTitle": true,
       "width": 1200,
       "height": 900,
-      "bytes": 84548,
+      "bytes": 19868,
       "objectKey": "images/projects/agentops/v1/card-1200.webp"
     },
     {
@@ -44,7 +44,7 @@
       "decorativeWhenAdjacentToTitle": false,
       "width": 960,
       "height": 540,
-      "bytes": 19248,
+      "bytes": 23708,
       "objectKey": "images/projects/agentops/v1/hero-960.webp"
     },
     {
@@ -55,7 +55,7 @@
       "decorativeWhenAdjacentToTitle": false,
       "width": 1600,
       "height": 900,
-      "bytes": 34204,
+      "bytes": 42870,
       "objectKey": "images/projects/agentops/v1/hero-1600.webp"
     },
     {
@@ -66,7 +66,7 @@
       "decorativeWhenAdjacentToTitle": false,
       "width": 800,
       "height": 800,
-      "bytes": 20820,
+      "bytes": 26544,
       "objectKey": "images/projects/agentops/v1/hero-mobile-800.webp"
     },
     {
@@ -77,7 +77,7 @@
       "decorativeWhenAdjacentToTitle": false,
       "width": 1200,
       "height": 630,
-      "bytes": 18822,
+      "bytes": 21400,
       "objectKey": "images/projects/agentops/v1/social-card.png"
     }
   ]
